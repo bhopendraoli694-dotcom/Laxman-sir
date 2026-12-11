@@ -1,0 +1,163 @@
+. CPU (Central Processing Unit)
+
+ 
+CPU is known as the Brain of the Computer. It is the main processing unit responsible for executing instructions, performing calculations and controlling the overall operations of a computer system.
+
+Main Functions:
+
+• Executes program instructions.
+
+• Performs arithmetic and logical operations.
+
+• Controls input and output operations.
+
+• Manages data processing.
+
+• Coordinates different hardware components.
+
+• Runs operating systems and applications.
+
+Examples: Intel Core i3, i5, i7, AMD Ryzen 5 and Ryzen 7.
+
+Applications: Desktop computers, laptops, servers and smartphones.
+
+2. GPU (Graphics Processing Unit)
+
+ 
+GPU is a specialized processor designed to perform multiple calculations simultaneously. It was originally developed for graphics processing but is now widely used in Artificial Intelligence and scientific computing.
+
+Main Functions:
+
+• Processes graphics and images.
+
+• Renders 2D and 3D graphics.
+
+• Supports video editing.
+
+• Performs parallel processing.
+
+• Accelerates AI and deep learning workloads.
+
+Examples: NVIDIA GeForce RTX 4090, RTX 5090 and AMD Radeon GPUs.
+
+Applications: Gaming, animation, video editing, AI training and scientific research.
+
+3. TPU (Tensor Processing Unit)
+
+ 
+TPU is a specialized processor developed by Google to accelerate Artificial Intelligence and Machine Learning operations, especially tensor and matrix calculations used in neural networks.
+
+Main Functions:
+
+• Accelerates machine learning.
+
+• Performs tensor calculations.
+
+• Supports deep learning models.
+
+• Processes large amounts of AI data.
+
+• Improves efficiency in neural network operations.
+
+Examples: Google Cloud TPU, TPU v4 and TPU v5e.
+
+Applications: AI model training, machine learning, image recognition, natural language processing and neural networks.
+
+4. MPU (Microprocessor Unit)
+
+ 
+MPU is a programmable processing unit implemented on a microchip. It performs arithmetic, logical and control operations according to instructions stored in memory.
+
+A microprocessor is essentially a CPU implemented as an integrated circuit.
+
+Main Functions:
+
+• Executes instructions.
+
+• Performs mathematical calculations.
+
+• Controls computer operations.
+
+• Processes digital data.
+
+• Communicates with memory and input/output devices.
+
+Examples: Intel 8085, Intel 8086 and modern microprocessors.
+
+Applications: Computers, embedded systems, industrial control systems and electronic devices.
+
+5. Major Differences Between CPU, GPU, TPU and MPU
+
+
+Basis
+CPU
+GPU
+TPU
+MPU
+
+Full form
+Central Processing Unit
+Graphics Processing Unit
+Tensor Processing Unit
+Microprocessor Unit
+
+Main purpose
+General processing
+Graphics processing
+AI processing
+General instruction processing
+
+Developed for
+General computing
+Graphics
+AI and ML
+Computer processing
+
+Processing
+Sequential and parallel
+Massive parallel
+AI-specialized parallel
+Depends on architecture
+
+Best use
+Everyday tasks
+Gaming and graphics
+AI and ML
+Computing systems
+
+Example
+Intel Core i5
+NVIDIA RTX
+Google TPU
+Intel 8085
+
+
+
+6. Advantages and Disadvantages
+
+
+Processor
+Advantages
+Disadvantages
+
+CPU
+Flexible and versatile
+Less efficient for massive parallel tasks
+
+GPU
+Excellent parallel processing
+Higher power consumption
+
+TPU
+Efficient for AI workloads
+Specialized applications
+
+MPU
+Compact and programmable
+Requires supporting memory and peripherals
+
+
+
+
+
+Conclusion: CPU handles general computing, GPU handles graphics and parallel computing, TPU accelerates AI calculations, and MPU refers to a microprocessor implemented on a chip. These processors play important roles in modern computing technology.
